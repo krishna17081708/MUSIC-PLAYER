@@ -1,0 +1,69 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: aliceblue;
+}
+.playlist
+{
+    margin: 50px;
+    color: hsla(240, 90%, 15%, 0.849);
+}
+.musicimage{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+.musicinfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.musicname
+{
+    margin-top: 50px;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-bottom: 0;
+    color: hsla(240, 90%, 15%, 0.849);
+}
+.musicgenre{
+    margin-top: 8px;
+    font-size: 1.25rem;
+    margin-bottom: 0;
+    color: hsla(240, 90%, 15%, 0.849);
+}
+.butt{
+    display: flex;
+    align-items: center;
+}
+.butt button{
+    margin-left: 40px;
+    margin-right: 40px;
+    font-size: 1.75rem;
+    border: none;
+    background-color: aliceblue;
+    cursor:pointer;
+    margin-top: 5px;
+}
+.slider{
+    display: flex;
+    align-items: center;
+}
+#progress{
+    width: 300px;
+}
+.play{
+    border: none;
+    font-size: 3rem;
+    background-color: aliceblue;
+    cursor: pointer;
+    border-radius: 25px;
+}
+p{
+    color: hsla(240, 90%, 15%, 0.849);
+}
