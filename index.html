@@ -14,16 +14,20 @@
         <p class="musicgenre">ROCK</p>
     </div>
     <div class="butt">
-        <button class="shuffle">🔀</button>
-        <button class="like">🩷</button>
-        <button class="volume">🔊</button>
+        <button id="next">⏩</button>
+        <button id="volume">🔊</button>
+        <button id="prev">⏪</button>
+        
     </div>
     <div class="slider">
-        <p class="time">0:19</p>
+        <p id="time">0:00</p>
         <input type="range" id="progress" value="0" min="0" step="1">
-        <p class="totaltime">05:18</p>
+        <p id="totaltime">00:00</p>
     </div>
-    <button class="play">▶️</button>
+    <button id="play">▶️</button>
+    <audio id="song">
+        <source src="music/RadioheadCreep.mp3" type="audio/mp3">
+    </audio>
     <script src="script.js"></script>
 </body>
 </html>

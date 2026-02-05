@@ -57,7 +57,7 @@ body{
 #progress{
     width: 300px;
 }
-.play{
+#play{
     border: none;
     font-size: 3rem;
     background-color: aliceblue;
