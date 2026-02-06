@@ -11,7 +11,7 @@ body{
     margin: 50px;
     color: hsla(240, 90%, 15%, 0.849);
 }
-.musicimage{
+#musicimage{
     width: 350px;
     height: 350px;
     border-radius: 50%;
@@ -23,7 +23,7 @@ body{
     flex-direction: column;
     align-items: center;
 }
-.musicname
+#musicname
 {
     margin-top: 50px;
     font-weight: bold;
@@ -31,7 +31,7 @@ body{
     margin-bottom: 0;
     color: hsla(240, 90%, 15%, 0.849);
 }
-.musicgenre{
+#musicgenre{
     margin-top: 8px;
     font-size: 1.25rem;
     margin-bottom: 0;
@@ -50,6 +50,9 @@ body{
     cursor:pointer;
     margin-top: 5px;
 }
+.butt #volume{
+    margin-right: 0;
+}
 .slider{
     display: flex;
     align-items: center;
@@ -66,4 +69,10 @@ body{
 }
 p{
     color: hsla(240, 90%, 15%, 0.849);
+}
+#volumebtn
+{
+    margin-top: 10px;
+    width: 50px;
+    
 }
